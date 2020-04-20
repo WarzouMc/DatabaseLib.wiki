@@ -1,5 +1,8 @@
 # DataBase class :
 
+> Package :
+  [`databaselib`](databaselib)
+
 ## Constructors :
   * `String host, String user, String password, String name, DataBaseTable dataBaseTable`
 
