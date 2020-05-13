@@ -5,4 +5,4 @@
 * databaselib.tables
 
 # Class :
-* databaselib.[DataBase](DataBase)
+* databaselib.[Database](Database)
