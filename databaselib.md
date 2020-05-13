@@ -1,5 +1,5 @@
 # Package :
-* databaselib.autosave
+* databaselib.[autosave](autosave)
 * databaselib.information
 * databaselib.manager
 * databaselib.tables
