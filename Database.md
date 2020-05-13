@@ -1,10 +1,10 @@
-# DataBase class :
+# Database class :
 
 > Package :
   [`databaselib`](databaselib)
 
 ## Constructors :
-  * `String host, String user, String password, String name, DataBaseTable dataBaseTable`
+  * `AbstractDatabaseTables abstractDatabaseTables`
 
 ## Methods :
   * `void load()`
@@ -24,6 +24,15 @@
 
   * `void modify(LinkedList<Object> values, LinkedList<Object> newValues)`
     - Modify line into the table.
+
+  * `char getChar(Object referenceValue, String column)`
+    - Get char for the `column` at reference value.
+
+  * `double getDouble(Object referenceValue, String column)`
+    - Get double for the `column` at reference value.
+
+  * `float getFloat(Object referenceValue, String column)`
+    - Get float for the `column` at reference value.
 
   * `long getLong(Object referenceValue, String column)`
     - Get long for the `column` at reference value.
