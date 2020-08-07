@@ -33,3 +33,17 @@ In first create a instance au DatabaseAutoLoader.
 `DatabaseAutoLoader databaseAutoLoader = new DatabaseAutoLoader()`
 
 Now you just need to do DatabaseAutoLoader#init() and DatabaseAutoLoader#load(long save)
+
+## Use your table
+
+# Get information in a table
+
+You need to obtain the Database object.
+
+To to that you could use [DatabaseAutoLoader#get(Object id)](https://warzoumc.github.io/DatabaseLib/javadoc/fr/warzou/databaselib/autosave/DatabaseAutoLoader.html#get(java.lang.Object))
+
+`Database database = databaseAutoLoader.get("random id");`
+
+Now you can get all value in your table with the different getters in Database.
+
+# Interact with the values in the table
