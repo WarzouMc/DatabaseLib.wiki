@@ -55,4 +55,4 @@ Now you could :
 * delete line with [Database#delete(LinkedList<Object> values)](https://warzoumc.github.io/DatabaseLib/javadoc/fr/warzou/databaselib/Database.html#delete(java.util.LinkedList))
 * modify line with [Database#modify(LinkedList<Object> values, LinkedList<Object> newValues)](https://warzoumc.github.io/DatabaseLib/javadoc/fr/warzou/databaselib/Database.html#modify(java.util.LinkedList,java.util.LinkedList))
 
-To have more help go on discord [![Discord](https://img.shields.io/discord/577196219252604942.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/5xQPmD2) and [readethedocs](https://warzoumc.github.io/DatabaseLib/javadoc/index.html)
+To have more help go on discord [![Discord](https://img.shields.io/discord/577196219252604942.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/5xQPmD2) and [readethedocs](https://warzoumc.github.io/DatabaseLib/javadoc/index.html).
