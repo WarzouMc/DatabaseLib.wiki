@@ -20,7 +20,7 @@ Create your table in code with [DatabaseTablesRegister](https://warzoumc.github.
 
 You need to use [DatabaseTable#add(Object id, DatabaseTablesRegister databaseTablesRegister)](https://warzoumc.github.io/DatabaseLib/javadoc/fr/warzou/databaselib/tables/DatabaseTable.html#add(java.lang.Object,fr.warzou.databaselib.tables.DatabaseTablesRegister))
 
-`new DatabaseTable().add(table_id, register);` (`table_id` it's a object (int, string, class, ...) using to get your table from [DatabaseAutoLoader#get(Object id)](https://warzoumc.github.io/DatabaseLib/javadoc/fr/warzou/databaselib/autosave/DatabaseAutoLoader.html#get(java.lang.Object))).
+`new DatabaseTable().add(table_id, register);` (`table_id` it's a object (int, string, class, ...) used to get your table from [DatabaseAutoLoader#get(Object id)](https://warzoumc.github.io/DatabaseLib/javadoc/fr/warzou/databaselib/autosave/DatabaseAutoLoader.html#get(java.lang.Object))).
 
 Now your table is setup.
 
