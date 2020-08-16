@@ -1,5 +1,11 @@
 # How to use
 
+## Need
+
+* [mysql-connector](https://dev.mysql.com/downloads/connector/j/)
+
+* [dbcp2](https://commons.apache.org/proper/commons-dbcp/download_dbcp.cgi)
+
 ## Start
 
 ### Add table
