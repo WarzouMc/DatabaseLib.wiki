@@ -10,7 +10,7 @@ Create your table in code with [DatabaseTablesRegister](https://warzoumc.github.
 
  * * Create a table register.
 
-`DatabaseTablesRegister register = new DatabaseTablesRegister(host, username, password, groupName, tableName, newCallOnReload);`
+`DatabaseTablesRegister register = new DatabaseTablesRegister(host, username, password, groupName, tableName, newCallOnReload, noStorage);`
 
  * * Add line
 
